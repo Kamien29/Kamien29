@@ -1,4 +1,4 @@
-# 🚀 Hi there! Welcome to my Dev Space  
+Hi there! Welcome to my Dev Space  
 
 <p align="center">
   <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="200"/>
